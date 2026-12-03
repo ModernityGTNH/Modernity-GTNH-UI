@@ -1,0 +1,152 @@
+{
+  "parent": "DEFAULT",
+  "button": {
+    "background": {
+      "type": "texture",
+      "location": "modularui2:gui/widgets/mc_button",
+      "imageWidth": 16,
+      "imageHeight": 32,
+      "u0": 0.0,
+      "v0": 0.0,
+      "u1": 1.0,
+      "v1": 0.5,
+      "bl": 2,
+      "bt": 2,
+      "br": 2,
+      "bb": 4,
+      "tiled": false,
+      "canApplyTheme": true
+    }
+  },
+  "button:hover": {
+    "background": {
+      "type": "texture",
+      "location": "modularui2:gui/widgets/mc_button_hovered",
+      "imageWidth": 16,
+      "imageHeight": 32,
+      "u0": 0.0,
+      "v0": 0.0,
+      "u1": 1.0,
+      "v1": 0.5,
+      "bl": 2,
+      "bt": 2,
+      "br": 2,
+      "bb": 4,
+      "tiled": false,
+      "canApplyTheme": true
+    }
+  },
+  "closeButton": {
+    "background": {
+      "type": "texture",
+      "location": "modularui2:gui/widgets/mc_button",
+      "imageWidth": 16,
+      "imageHeight": 32,
+      "u0": 0.0,
+      "v0": 0.0,
+      "u1": 1.0,
+      "v1": 0.5,
+      "bl": 2,
+      "bt": 2,
+      "br": 2,
+      "bb": 4,
+      "tiled": false,
+      "canApplyTheme": true
+    }
+  },
+  "closeButton:hover": {
+    "background": {
+      "type": "texture",
+      "location": "modularui2:gui/widgets/mc_button_hovered",
+      "imageWidth": 16,
+      "imageHeight": 32,
+      "u0": 0.0,
+      "v0": 0.0,
+      "u1": 1.0,
+      "v1": 0.5,
+      "bl": 2,
+      "bt": 2,
+      "br": 2,
+      "bb": 4,
+      "tiled": false,
+      "canApplyTheme": true
+    }
+  },
+  "toggleButton": {
+    "background": {
+      "type": "texture",
+      "location": "modularui2:gui/widgets/mc_button",
+      "imageWidth": 16,
+      "imageHeight": 32,
+      "u0": 0.0,
+      "v0": 0.0,
+      "u1": 1.0,
+      "v1": 0.5,
+      "bl": 2,
+      "bt": 2,
+      "br": 2,
+      "bb": 4,
+      "tiled": false,
+      "canApplyTheme": true
+    },
+    "selectedBackground": {
+      "type": "texture",
+      "location": "modularui2:gui/widgets/mc_button_disabled",
+      "imageWidth": 16,
+      "imageHeight": 16,
+      "bl": 2,
+      "bt": 2,
+      "br": 2,
+      "bb": 4,
+      "tiled": false,
+      "canApplyTheme": true
+    }
+  },
+  "toggleButton:hover": {
+    "background": {
+      "type": "texture",
+      "location": "modularui2:gui/widgets/mc_button_hovered",
+      "imageWidth": 16,
+      "imageHeight": 32,
+      "u0": 0.0,
+      "v0": 0.0,
+      "u1": 1.0,
+      "v1": 0.5,
+      "bl": 2,
+      "bt": 2,
+      "br": 2,
+      "bb": 4,
+      "tiled": false,
+      "canApplyTheme": true
+    },
+    "selectedBackground": "none"
+  },
+  "itemSlot": {
+    "background": {
+      "type": "texture",
+      "location": "modularui2:gui/slot/item",
+      "imageWidth": 18,
+      "imageHeight": 18,
+      "bl": 1,
+      "bt": 2,
+      "br": 1,
+      "bb": 1,
+      "tiled": false,
+      "canApplyTheme": true
+    }
+  },
+  "fluidSlot": {
+    "background": {
+      "type": "texture",
+      "location": "modularui2:gui/slot/fluid",
+      "imageWidth": 18,
+      "imageHeight": 18,
+      "bl": 1,
+      "bt": 2,
+      "br": 1,
+      "bb": 1,
+      "tiled": false,
+      "canApplyTheme": true
+    }
+  }
+}
