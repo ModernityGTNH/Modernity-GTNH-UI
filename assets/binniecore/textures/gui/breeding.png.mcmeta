@@ -1,0 +1,8 @@
+{
+  "myctmlib": {
+    "beeRegion": [0, 0, 48, 48],
+    "beeCenter": [24, 24],
+    "beeSize": 48,
+    "beeScale": 0.82
+  }
+}
