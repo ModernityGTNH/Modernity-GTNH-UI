@@ -2,5 +2,17 @@
   "pack": {
     "pack_format": 1,
     "description": "§bModrenity-GTNH-UI-v1.2.1"
+  },
+  "myctmlib": {
+    "enableBeeJsonModels": true,
+    "beeGuiColors": {
+      "light": {
+        "drone_slot": "#878FA5",
+        "queen_slot": "#878FA5"
+      }
+    },
+    "enableKubaTechJsonModels": {
+      "mega_industrial_apiary": true
+    }
   }
 }
